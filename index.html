@@ -1063,70 +1063,41 @@
     .reveal-delay-3 { transition-delay: 0.3s; }
 
     /* ══════════════════════════════════════
-       UNIFICACIÓN DE SECCIONES (sin saltos blancos)
+       PALETA CREMA — SECCIONES CLARAS
     ══════════════════════════════════════ */
 
-    /* Nosotros: oscuro suave */
+    /* Elimina el gap blanco en la sección servicios */
+    #servicios {
+      background: var(--dark);
+    }
+
+    /* Nosotros — crema cálida */
     #nosotros {
-      background: #1E1E1E;
-    }
-
-    #nosotros .about-content h2 {
-      color: var(--white);
-    }
-
-    #nosotros .about-content p {
-      color: rgba(255,255,255,0.60);
+      background: #F6F1E9;
     }
 
     #nosotros .value-item {
-      background: rgba(255,255,255,0.05);
-      border-color: rgba(255,255,255,0.08);
-      border-left: 3px solid var(--red);
+      background: #EAE3D6;
+      border-color: #DDD5C6;
     }
 
-    #nosotros .value-item h4 { color: var(--white); }
-    #nosotros .value-item p  { color: rgba(255,255,255,0.52); }
-
-    /* Cobertura: oscuro intermedio */
+    /* Cobertura — crema ligeramente más fría para distinguirla */
     #cobertura {
-      background: #222222;
+      background: #F2EDE4;
     }
-
-    #cobertura .sec-title { color: var(--white); }
-    #cobertura .sec-desc  { color: rgba(255,255,255,0.55); }
-
-    #cobertura .zones h3 { color: var(--white); }
 
     #cobertura .zone-list li {
-      background: rgba(255,255,255,0.04);
-      border-color: rgba(255,255,255,0.09);
-      color: rgba(255,255,255,0.88);
-      box-shadow: none;
+      background: #FFFFFF;
+      border-color: #DDD8D0;
     }
 
     #cobertura .zone-list li:hover {
-      border-color: rgba(181,40,40,0.5);
-      background: rgba(255,255,255,0.07);
+      border-color: var(--red);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
     }
 
     #cobertura .coverage-note {
-      background: rgba(255,255,255,0.04);
-      border-left-color: var(--red);
-      color: rgba(255,255,255,0.58);
-      box-shadow: none;
-    }
-
-    /* Gradiente de entrada en secciones claras → suaviza el corte */
-    #nosotros::before,
-    #cobertura::before {
-      content: '';
-      display: block;
-      height: 56px;
-      margin-top: -56px;
-      pointer-events: none;
-      position: relative;
-      z-index: 1;
+      background: #FFFFFF;
     }
 
     /* ══════════════════════════════════════
