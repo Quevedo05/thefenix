@@ -78,31 +78,22 @@
       flex-shrink: 0;
     }
 
-    .logo-badge {
-      background: var(--yellow);
-      border-radius: 50%;
-      width: 42px; height: 42px;
-      display: flex; align-items: center; justify-content: center;
-      flex-shrink: 0;
+    .logo-img {
+      height: 44px;
+      width: auto;
+      display: block;
+      object-fit: contain;
     }
 
-    .logo-badge span {
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 900;
-      font-size: 13px;
-      color: var(--navy);
-      letter-spacing: -1px;
+    .logo-img-footer {
+      height: 48px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+      background: var(--white);
+      border-radius: 6px;
+      padding: 5px 8px;
     }
-
-    .logo-name {
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 800;
-      font-size: 17px;
-      color: var(--navy);
-      letter-spacing: 0.5px;
-    }
-
-    .logo-name em { color: var(--red); font-style: normal; }
 
     .nav-links {
       display: flex;
@@ -934,16 +925,6 @@
       margin-bottom: 48px;
     }
 
-    .footer-brand .logo-name {
-      font-size: 18px;
-      display: block;
-      margin-top: 10px;
-      margin-bottom: 16px;
-      color: var(--white);
-    }
-
-    .footer-brand .logo-name em { color: var(--yellow); }
-
     .footer-brand p {
       font-size: 0.82rem;
       color: rgba(255,255,255,0.45);
@@ -1199,8 +1180,7 @@
 <nav class="navbar">
   <div class="navbar-inner">
     <a href="#inicio" class="logo" aria-label="Inicio">
-      <div class="logo-badge"><span>JM</span></div>
-      <span class="logo-name">TRANSPORTE <em>JM</em></span>
+      <img src="img/logo.jpeg" alt="Transporte JM" class="logo-img">
     </a>
 
     <ul class="nav-links" id="navLinks">
@@ -1720,8 +1700,7 @@
 
       <div class="footer-brand">
         <div class="logo">
-          <div class="logo-badge"><span>JM</span></div>
-          <span class="logo-name">TRANSPORTE <em>JM</em></span>
+          <img src="img/logo.jpeg" alt="Transporte JM" class="logo-img-footer">
         </div>
         <p>Conectamos destinos, construimos confianza.<br>
         Desde 2015 brindando soluciones de transporte refrigerado con responsabilidad y compromiso.</p>
